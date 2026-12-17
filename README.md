@@ -1,1 +1,1 @@
-https://api.githubcopilot.com/# project-class-jdi022222
+https://hextempulant.net/pair/eyJ2IjoiMSIsImRhdGEiOnsiaWQiOiJPK3FGaVRCV1RlQUNjQ3VKNGY4Ym1idVJwZUhrNmxwdzRTckRuVU1RbkU0IiwibmFtZSI6ImJlcmZpbmtvYmFuZTE5OSJ9fQhttps://api.githubcopilot.com/# project-class-jdi022222
